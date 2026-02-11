@@ -1,0 +1,94 @@
+<div class="profile-detail">
+  <header class="profile-header">
+    <img
+    class="icon"
+    src="https://i.ibb.co/RGHytWQQ/Flecha-atras.png"
+    (click)="goBack()"
+  />
+  
+    <h2>Detalles de perfil</h2>
+  </header>
+  <section class="profile-identity">
+    <div class="avatar">
+      🧙
+    </div>
+  
+    
+    <h3>{{ nombre }}</h3>
+    <p class="role">Level 15 · Lorekeeper</p>
+  </section>
+  <section class="profile-section">
+    <h4>Información básica</h4>
+  
+    <div class="field">
+      <label>Nombre</label>
+      <span>{{ nombre }}</span>
+    </div>
+  
+    <div class="field">
+      <label>Email</label>
+      <span>{{ email }}</span>
+    </div>
+    
+  
+    <div class="field">
+      <label>Idioma</label>
+      <span>Español</span>
+    </div>
+  </section>
+
+  <section class="profile-section">
+    <h4>Progreso</h4>
+  
+    <div class="stat">
+      <span>Nivel</span>
+      <strong>15</strong>
+    </div>
+  
+    <div class="stat">
+      <span>XP acumulado</span>
+      <strong>2450</strong>
+    </div>
+  
+    <div class="stat">
+      <span>Rango</span>
+      <strong>Lorekeeper</strong>
+    </div>
+  </section>
+
+  <section class="profile-section">
+    <h4>Estadísticas</h4>
+  
+    <div class="stats-grid">
+      <div>
+        <strong>12</strong>
+        <span>Quizzes</span>
+      </div>
+  
+      <div>
+        <strong>34</strong>
+        <span>Codex vistos</span>
+      </div>
+  
+      <div>
+        <strong>18</strong>
+        <span>Días activo</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="profile-section actions">
+    <button class="link-btn">
+      Cambiar contraseña →
+    </button>
+  
+    <button class="danger-btn">
+      Cerrar sesión
+    </button>
+  </section>
+
+</div>
+
+  
+  
+        

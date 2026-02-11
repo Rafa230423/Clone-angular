@@ -1,0 +1,294 @@
+:host {
+  display: block;
+  background: #1c1c1c;
+  color: #f5e6b3;
+  min-height: 100vh;
+  padding: 16px;
+  font-family: 'Cinzel', serif;
+  padding-bottom: 96px; /* deja respirar el bottom nav */
+}
+/* ===== FRANJA SUPERIOR ===== */
+.top-header {
+  background: #181412; /* marrón sólido */
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Bienvenido */
+.welcome {
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 1px;
+  opacity: 0.9;
+}
+
+/* Icono usuario */
+.user-icon img {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+
+/* CONTENEDOR DE SALUDO + SEARCH */
+.home-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 18px 0 22px;
+  gap: 16px;
+}
+
+/* Hola usuario */
+.greeting {
+  color: #f2d37a;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 14px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== BUSCADOR PEQUEÑO ===== */
+.search {
+  display: flex;
+  align-items: center;
+  background: #2a2a2a;
+  border-radius: 22px;
+  padding: 4px 6px 4px 14px;
+  border: 1px solid #3a2a1a;
+  max-width: 240px;
+}
+
+.search input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e8dcc0;
+  font-size: 13px;
+}
+
+.search input::placeholder {
+  color: #b8a77a;
+}
+
+.search button {
+  background: transparent;
+  border: none;
+  padding: 0 6px;
+  cursor: pointer;
+}
+
+.search button img {
+  width: 22px; /* antes 18px */
+  height: 22px;
+}
+
+  
+
+.card {
+  background: #2a2a2a;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* CARD TEMA DE LA SEMANA */
+.featured {
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Imagen */
+.featured-image {
+  position: relative;
+  height: 180px;
+  background-image: url('https://i.ibb.co/zTDjQ0RC/home-hero-ring.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Badge sobre imagen */
+.featured-image .badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(180, 150, 80, 0.9);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Contenido */
+.featured-content {
+  padding: 16px;
+}
+
+.featured-content h3 {
+  margin: 0 0 6px;
+  color: #f5e6b3;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+}
+
+.featured-content p {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* Footer */
+.featured .footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.featured .time {
+  background: #b89b5e;
+  color: #000;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* Botón pequeño y discreto */
+.btn-resume {
+  background: transparent;
+  color: #d4af37;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+
+.card.progress {
+  position: relative;
+  background-image: url('https://i.ibb.co/Q7wdvBHN/Chat-GPT-Image-7-feb-2026-04-07-47-p-m.png');
+  background-size: cover;
+  background-position: center;
+  border-radius: 18px;
+  padding: 20px;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Overlay oscuro */
+.card.progress::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.55),
+    rgba(0, 0, 0, 0.85)
+  );
+  z-index: 0;
+}
+
+.card.progress h4,
+.card.progress p,
+.card.progress .percent {
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.progress .bar {
+  position: relative;
+  z-index: 1;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 6px;
+  margin: 12px 0;
+}
+
+.progress .fill {
+  height: 100%;
+  background: #d4af37;
+  border-radius: 6px;
+}
+
+.card.progress .percent {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+
+
+
+
+.quick {
+  display: flex;
+  justify-content: space-around;
+}
+/*///////////// Íconos del menú inferior /////////////////////////////////// */
+.bottom-nav {
+  position: fixed;
+  bottom: 8px; /* ⬇️ baja un poco más */
+  left: 8px;
+  right: 8px;
+
+  background: #181412;
+  border-radius: 18px;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  padding: 10px 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  z-index: 100;
+}
+
+/* Íconos del menú */
+.bottom-nav img {
+  width: 26px;
+  height: 26px;
+  opacity: 0.45;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.bottom-nav img:hover {
+  opacity: 0.8;
+}
+
+/* ACTIVO */
+.bottom-nav img.active {
+  opacity: 1;
+  transform: translateY(-4px) scale(1.1);
+  filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.8));
+}
+
+/* === IMÁGENES Y AJUSTES VISUALES === */
+
+.hero-img {
+  width: 100%;
+  border-radius: 16px;
+  margin: 12px 0;
+}
+
+
+.quick img {
+  width: 64px;
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.bottom-nav img {
+  width: 28px;
+  cursor: pointer;
+}
+
+/* Progreso con fondo */
+.progress-bg {
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  padding: 12px;
+}
+

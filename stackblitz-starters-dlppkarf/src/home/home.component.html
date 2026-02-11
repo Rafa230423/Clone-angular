@@ -1,0 +1,93 @@
+<!-- HEADER SOLO FRANJA -->
+<header class="top-header">
+  <span class="welcome">| Bienvenido</span>
+
+  <span class="user-icon" (click)="goTo('/profile-detail')">
+    <img src="https://i.ibb.co/C3MYrtNy/icon-user.png" />
+  </span>
+</header>
+
+<!-- CONTENIDO PRINCIPAL -->
+<section class="home-top">
+  <h1 class="greeting">Hola, {{ nombre }}!</h1>
+
+  <div class="search">
+    <input placeholder="¿Qué estás buscando?" />
+    <button>
+      <img src="https://i.ibb.co/LD4XsRgK/Chat-GPT-Image-9-feb-2026-01-26-52-a-m.png" />
+    </button>
+  </div>
+</section>
+
+
+
+
+<section class="card featured">
+
+  <div class="featured-image">
+    <span class="badge">Tema de la semana</span>
+  </div>
+
+  <div class="featured-content">
+    <h3>EL ANILLO ÚNICO</h3>
+    <p>Descubre su origen y la magnitud de su poder</p>
+
+    <div class="footer">
+      <span class="time">2 min</span>
+      <button class="btn-resume">Ver resumen ▶</button>
+    </div>
+  </div>
+
+</section>
+
+
+<section class="card progress">
+  <h4>TU VIAJE</h4>
+  <p>Completa el Quiz diario para ganar +XP</p>
+
+  <div class="bar">
+    <div class="fill" [style.width.%]="progress"></div>
+  </div>
+
+  <span class="percent">{{ progress }}%</span>
+</section>
+
+
+<section class="quick">
+  <div (click)="goTo('/quiz')">
+    <img src="https://i.ibb.co/qY7yhT19/Codex.png" />
+    <span>Quiz Diario</span>
+  </div>
+
+  <div (click)="goTo('/codex')">
+    <img src="https://i.ibb.co/Y7Cvxdtz/quiz.png" />
+    <span>Codex</span>
+  </div>
+
+  <div (click)="goTo('/character/gandalf')">
+    <img src="https://i.ibb.co/Xr48kCsp/Personaje-random.png" />
+    <span>Personaje Random</span>
+  </div>
+</section>
+
+<nav class="bottom-nav">
+  <img
+    src="https://i.ibb.co/d0jvxDWR/icono-castillo-menu.png"
+    class="nav-item"
+    [class.active]="activeRoute === 'home'"
+    (click)="goTo('/home')"
+  />
+
+  <img
+    src="https://i.ibb.co/xS9FXsxQ/icono-de-libro-menu.png"
+    class="nav-item"
+    [class.active]="activeRoute === 'codex'"
+    (click)="goTo('/codex')"
+  />
+
+  <img src="https://i.ibb.co/C5SwnrHX/icono-mapa-menu.png" (click)="goTo('/map')" />
+
+  <img
+  src="https://i.ibb.co/GmQc1xF/iconoespadamenu.png"
+  (click)="goTo('/missions')"
+/>

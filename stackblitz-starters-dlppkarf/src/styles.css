@@ -1,0 +1,193 @@
+/* Base móvil */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #1c1a17;
+}
+
+/* Landing */
+.landing {
+  min-height: 100vh;
+  padding: 24px 16px;
+
+  background-color: #1c1a17;
+  background-image: url('https://i.ibb.co/0pk3ZD7b/landing-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  color: #f5f1e8;
+}
+
+/* Título principal */
+.landing h1 {
+  font-family: 'Uncial Antiqua', serif;
+  font-size: 2.4rem;        /* tamaño móvil */
+  line-height: 1.2;
+  margin-bottom: 16px;
+  color: #ffffff;
+}
+
+/* Subtítulo */
+.landing p {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 320px;         /* ancho típico móvil */
+  margin-bottom: 28px;
+  color: #e6dccb;
+}
+
+/* Botón */
+button {
+  padding: 14px 32px;
+  border: none;
+  border-radius: 999px;
+  background-color: #8b5e34;
+  color: #ffffff;
+
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #a47148;
+}
+
+/* LOGIN */
+.login {
+  min-height: 100vh;
+  padding: 24px 16px;
+
+  background-color: #1c1a17;
+  background-image: url('https://i.ibb.co/0pk3ZD7b/landing-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  color: #ffffff;
+}
+
+/* Título */
+.login h1 {
+  font-family: 'Uncial Antiqua', serif;
+  font-size: 2.2rem;
+  text-align: center;
+  margin: 40px 0 32px;
+  line-height: 1.2;
+}
+
+/* Formulario */
+.form {
+  width: 100%;
+  max-width: 320px;
+}
+
+/* Labels */
+.form label {
+  font-size: 0.9rem;
+  color: #ffffff;
+  margin-top: 20px;
+  display: block;
+}
+
+/* Input */
+.input-group {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.6);
+  margin-bottom: 16px;
+}
+
+.input-group input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 10px 0;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.input-group input::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+/* Iconos */
+.icon {
+  font-size: 1rem;
+  color: #4caf50;
+}
+
+/* Links */
+.forgot {
+  font-size: 0.85rem;
+  text-align: right;
+  display: block;
+  margin: 8px 0 24px;
+  color: #ffffff;
+}
+
+.register {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-bottom: 24px;
+}
+
+.register span {
+  color: #f5d76e;
+  font-weight: 600;
+}
+
+/* Botón */
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 999px;
+  background-color: #7a3e1d;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+
+/* HOME */
+.home {
+  min-height: 100vh;
+  padding: 24px 16px;
+
+  background-color: #1c1a17;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  color: #f5f1e8;
+}
+
+.home h1 {
+  font-family: 'Uncial Antiqua', serif;
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+}
+
+.home p {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 320px;
+}

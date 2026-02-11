@@ -1,0 +1,49 @@
+<div class="login">
+
+  <h1>Recuperar<br />contraseña</h1>
+
+  <div class="form">
+
+    <label>E-mail</label>
+    <div class="input-group">
+      <input
+        type="email"
+        placeholder="correo@email.com"
+        [(ngModel)]="email"
+      />
+    </div>
+
+    <label>Nueva contraseña</label>
+    <div class="input-group">
+      <input
+        type="password"
+        placeholder="••••••••"
+        [(ngModel)]="newPassword"
+      />
+    </div>
+
+    <label>Confirmar contraseña</label>
+    <div class="input-group">
+      <input
+        type="password"
+        placeholder="••••••••"
+        [(ngModel)]="confirmPassword"
+      />
+    </div>
+
+    <p class="error" *ngIf="error">{{ error }}</p>
+    <p class="success" *ngIf="success">{{ success }}</p>
+
+    <button class="btn-primary" (click)="recover()">
+      Actualizar contraseña
+    </button>
+
+    <p class="register">
+      <span (click)="goToLogin()">Volver al login</span>
+    </p>
+
+  </div>
+
+</div>
+
+

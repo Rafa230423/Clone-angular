@@ -1,0 +1,123 @@
+<header class="missions-header">
+<span>| Misiones</span>
+</header>
+
+<section class="missions-container">
+
+<!-- Background -->
+<div class="missions-bg"></div>
+
+<div class="missions-content">
+
+  <h1>Desafío Diario</h1>
+  <p class="subtitle">
+    Responde 5 preguntas para ganar XP
+  </p>
+
+  <!-- Progreso -->
+  <div class="progress-row">
+
+    <img
+      *ngFor="let q of questions; let i = index"
+      class="question-icon"
+      [class.completed]="i < currentQuestion"
+      src="https://i.ibb.co/sv8VVfFs/Recurso-10-2x.png"
+    />
+
+  </div>
+
+  <p class="progress-text">
+    {{ progress }}% completado
+  </p>
+
+  <!-- Juego -->
+  <div class="quiz-box" *ngIf="quizStarted && !quizFinished">
+
+    <h3>{{ questions[currentQuestion]?.question }}</h3>
+
+    <button
+      *ngFor="let option of questions[currentQuestion]?.options"
+      (click)="answer(option)"
+    >
+      {{ option }}
+    </button>
+
+  </div>
+
+  <div *ngIf="quizFinished" class="finished">
+    🎉 ¡Desafío completado!
+    <br>
+    XP ganado: {{ xp }}
+  </div>
+
+  <button class="start-btn" (click)="startQuiz()">
+  Empezar Quiz
+</button>
+
+  <!-- LOGROS -->
+  <h2 class="section-title">LOGROS</h2>
+
+  <div class="achievements">
+
+    <div class="achievement">
+      <img src="https://i.ibb.co/pr2g509D/ring-of-power.png">
+      <p>Ring of Power<br>3/5 Quests</p>
+    </div>
+
+    <div class="achievement">
+      <img src="https://i.ibb.co/tp1z954h/shieldofvalor.png">
+      <p>Shield of Valor<br>Completed</p>
+    </div>
+
+    <div class="achievement">
+      <img src="https://i.ibb.co/wF9YsLbN/runemaster.png">
+      <p>Rune Master<br>10/100</p>
+    </div>
+
+    <div class="achievement">
+      <img src="https://i.ibb.co/k6BqjvbS/Ancient-arrowhead.png">
+      <p>Ancient Arrowhead<br>2/10</p>
+    </div>
+
+    <div class="achievement">
+      <img src="https://i.ibb.co/2T90Pg9/lionheart.png">
+      <p>Lionheart Amulet<br>50 XP</p>
+    </div>
+
+    <div class="achievement">
+      <img src="https://i.ibb.co/ZbXJvgq/mystic-orb.png">
+      <p>Mystic Orb<br>8/8</p>
+    </div>
+
+  </div>
+
+</div>
+
+</section>
+
+
+<nav class="bottom-nav">
+
+<img
+  src="https://i.ibb.co/d0jvxDWR/icono-castillo-menu.png"
+  routerLink="/home"
+/>
+
+<img
+  src="https://i.ibb.co/xS9FXsxQ/icono-de-libro-menu.png"
+  routerLink="/codex"
+/>
+
+<img
+  src="https://i.ibb.co/C5SwnrHX/icono-mapa-menu.png"
+  routerLink="/map"
+/>
+
+<img
+  src="https://i.ibb.co/GmQc1xF/iconoespadamenu.png"
+  routerLink="/missions"
+/>
+
+</nav>
+
+

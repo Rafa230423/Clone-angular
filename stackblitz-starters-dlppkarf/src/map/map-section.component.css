@@ -1,0 +1,199 @@
+:host {
+  display: block;
+  background: #1c1c1c;
+  min-height: 100vh;
+  color: #fff;
+
+  padding-bottom: 90px; /* 👈 espacio para el menú */
+}
+
+.map-header {
+  padding: 14px;
+  background: #181412;
+  font-family: 'Cinzel', serif;
+}
+
+.map-container {
+  position: relative;
+  padding: 16px;
+  width: 100%;
+  overflow: hidden;   /* 👈 CLAVE */
+  box-sizing: border-box;
+}
+
+.map-image {
+  width: 100%;
+  max-width: 100%;    /* 👈 evita overflow */
+  height: 75vh;
+
+  object-fit: cover;
+  object-position: center 40%;
+
+  border-radius: 16px;
+  display: block;
+}
+
+
+
+.map-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.map-card button {
+  margin-top: 8px;
+  background: #a8743a;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 12px;
+  color: #fff;
+}
+
+.how-to {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 46px;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #181412;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px;
+}
+
+/* Contenedor del pin */
+.pin-wrapper {
+  position: absolute;
+  bottom: 38%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Pin */
+.map-pin {
+  width: 34px;
+  cursor: pointer;
+  z-index: 3;
+}
+
+/* Card oculta por defecto */
+.map-card {
+  position: absolute;
+  bottom: 45px; /* Sale encima del pin */
+  left: 50%;
+  background: #2a2a2a;
+  padding: 12px;
+  border-radius: 14px;
+  width: 220px;
+  text-align: center;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease;
+
+  transform: translateX(-50%) translateY(10px);
+}
+
+/* Mostrar card al hacer hover */
+.pin-wrapper:hover .map-card {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.map-overlay {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(24, 20, 18, 0.85);
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-family: 'Cinzel', serif;
+  z-index: 5;
+  text-align: center;
+
+  width: calc(100% - 40px); /* 👈 mismo ancho del mapa */
+  max-width: 90%;
+  white-space: normal;
+}
+
+.map-overlay.bottom {
+  bottom: 140px; /* Encima del menú */
+}
+
+
+/*///////////// Íconos del menú inferior /////////////////////////////////// */
+.bottom-nav {
+  position: fixed;
+  bottom: 8px; /* ⬇️ baja un poco más */
+  left: 8px;
+  right: 8px;
+
+  background: #181412;
+  border-radius: 18px;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  padding: 10px 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  z-index: 100;
+}
+
+/* Íconos del menú */
+.bottom-nav img {
+  width: 26px;
+  height: 26px;
+  opacity: 0.45;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.bottom-nav img:hover {
+  opacity: 0.8;
+}
+
+/* ACTIVO */
+.bottom-nav img.active {
+  opacity: 1;
+  transform: translateY(-4px) scale(1.1);
+  filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.8));
+}
+
+/* Texto flotante sobre el mapa */
+.map-overlay {
+  position: relative; /* 👈 ya no flotante */
+  margin: 16px auto 24px auto;
+
+  background: rgba(24, 20, 18, 0.85);
+  padding: 10px 18px;
+  border-radius: 20px;
+
+  font-size: 14px;
+  font-family: 'Cinzel', serif;
+
+  z-index: 2;
+  text-align: center;
+  max-width: 90%;
+  margin-top: 24px;
+
+}
+
+/* Arriba */
+.map-overlay.top {
+  top: 24px;
+}
+
+/* Abajo */
+.map-overlay.bottom {
+  bottom: 24px;
+}

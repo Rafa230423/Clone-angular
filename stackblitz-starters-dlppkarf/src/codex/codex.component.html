@@ -1,0 +1,105 @@
+<div class="codex">
+
+  <!-- BANNER -->
+  <section class="codex-banner">
+    <img
+      class="banner-bg"
+      src="https://i.ibb.co/JFyhgMLJ/banner-codex.jpg"
+      alt="Codex banner"
+    />
+
+    <div class="banner-overlay">
+      <h1>CODEX</h1>
+
+      <div class="spoiler">
+        <span>SPOILER</span>
+        <div class="toggle">ON</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUSCADOR -->
+  <div class="search codex-search">
+    <input placeholder="¿Qué estás buscando?" />
+    <button>
+      <img
+        src="https://i.ibb.co/LD4XsRgK/Chat-GPT-Image-9-feb-2026-01-26-52-a-m.png"
+        alt="Buscar"
+      />
+    </button>
+  </div>
+  
+  <!-- TABS -->
+  <div class="tabs">
+    <button class="active">Personajes</button>
+    <button>Lugares</button>
+    <button>Artefactos</button>
+    <button>Razas</button>
+  </div>
+
+  <!-- LISTA -->
+  <section class="codex-list"  >
+
+    <article class="codex-card" (click)="goToCharacter('gandalf')">
+      <img src="https://i.ibb.co/bgX51V3m/handalf.png" />
+      <div class="info">
+        <h3>GANDALF</h3>
+        <p>
+          Gandalf no era un humano, ni un elfo, ni un simple mago.
+          Era un Maia, un espíritu inmortal.
+        </p>
+      </div>
+      <span class="arrow">›</span>
+    </article>
+
+    <article class="codex-card">
+      <img src="https://i.ibb.co/YFJGSL5G/Sam.webp" />
+      <div class="info">
+        <h3>SAM</h3>
+        <p>
+          Fiel compañero de Frodo, símbolo de la lealtad
+          y la esperanza.
+        </p>
+      </div>
+      <span class="arrow">›</span>
+    </article>
+
+    <article class="codex-card">
+      <img src="https://i.ibb.co/fYhXVk4W/legolas.png" />
+      <div class="info">
+        <h3>LÉGOLAS</h3>
+        <p>
+          Príncipe elfo del Bosque Negro,
+          arquero legendario.
+        </p>
+      </div>
+      <span class="arrow">›</span>
+    </article>
+
+  </section>
+
+  
+  <nav class="bottom-nav">
+    <img
+      src="https://i.ibb.co/d0jvxDWR/icono-castillo-menu.png"
+      (click)="goTo('/home')"
+      [class.active]="activeRoute === 'home'"
+    />
+  
+    <img
+      src="https://i.ibb.co/xS9FXsxQ/icono-de-libro-menu.png"
+      (click)="goTo('/codex')"
+      [class.active]="activeRoute === 'codex'"
+    />
+  
+    
+    <img src="https://i.ibb.co/C5SwnrHX/icono-mapa-menu.png" (click)="goTo('/map')" />
+    
+    <img
+    src="https://i.ibb.co/GmQc1xF/iconoespadamenu.png"
+    (click)="goTo('/missions')"
+  />
+  </nav>
+  
+</div>
+

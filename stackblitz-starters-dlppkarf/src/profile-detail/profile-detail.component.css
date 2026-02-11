@@ -1,0 +1,126 @@
+/* CONTENEDOR GENERAL */
+.profile-detail {
+  min-height: 100vh;
+  padding: 16px;
+  background-color: #1c1a17;
+  color: #f5f1e8;
+  font-family: 'Montserrat', sans-serif;
+}
+.profile-detail.profile-header.icon {
+  width: 26px;
+  cursor: pointer;
+}
+/* HEADER */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.profile-header h2 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #f5f1e8;
+  font-size: 1.2rem;
+}
+
+/* IDENTIDAD */
+.profile-identity {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.profile-identity .avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: #2a2622;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  margin: 0 auto 12px;
+}
+
+.profile-identity h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.profile-identity .role {
+  font-size: 0.9rem;
+  color: #d6c7a1;
+}
+
+/* SECCIONES */
+.profile-section {
+  background: #26231f;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.profile-section h4 {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+  color: #f5d76e;
+}
+
+/* CAMPOS */
+.field {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.field label {
+  color: #cfc6b3;
+}
+
+/* PROGRESO */
+.stat {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+/* ESTADÍSTICAS */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+}
+
+.stats-grid strong {
+  display: block;
+  font-size: 1.2rem;
+  color: #f5d76e;
+}
+
+.stats-grid span {
+  font-size: 0.75rem;
+  color: #cfc6b3;
+}
+
+/* ACCIONES */
+.actions button {
+  width: 100%;
+  background: none;
+  border: none;
+  color: #f5f1e8;
+  padding: 12px 0;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.actions .danger-btn {
+  color: #e57373;
+}

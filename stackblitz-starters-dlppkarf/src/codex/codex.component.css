@@ -1,0 +1,203 @@
+.codex {
+  background: #1c1c1c;
+  color: #f5e6b3;
+  min-height: 100vh;
+  padding-bottom: 90px;
+}
+
+/* BANNER */
+.codex-banner {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 38px;
+  letter-spacing: 3px;
+  color: #f1d37a;
+  margin: 0;
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.banner-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.7),
+    rgba(28, 28, 28, 1)
+  );
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.banner-overlay h1 {
+  font-size: 36px;
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+.spoiler {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.toggle {
+  background: #d4af37;
+  color: #000;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/*/////////////////// Buscador – Codex ///////////////////////////////////////////////////////////////*/
+.codex-search {
+  display: flex;
+  align-items: center;
+  background: #2a2a2a;
+  border-radius: 30px;
+  padding: 6px 12px;
+  border: 1px solid #3a2a1a;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto 16px auto;
+}
+
+.codex-search input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e8dcc0;
+  font-size: 12px;
+}
+
+.codex-search input::placeholder {
+  color: #b8a77a;
+}
+
+.codex-search button {
+  background: transparent; /* sin fondo marrón */
+  border: none;
+  cursor: pointer;
+  padding-left: 8px;
+}
+
+.codex-search button img {
+  width: 24px; /* +2px más grande */
+  height: 24px;
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  gap: 8px;
+  padding: 0 16px;
+  margin-bottom: 12px;
+}
+
+.tabs button {
+  background: #2a2a2a;
+  border: none;
+  color: #ccc;
+  padding: 6px 12px;
+  border-radius: 14px;
+  font-size: 13px;
+}
+
+.tabs .active {
+  background: #d4af37;
+  color: #000;
+}
+
+/* LIST */
+.codex-list {
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.codex-card {
+  background: #2a2a2a;
+  border-radius: 14px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.codex-card img {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.codex-card .info {
+  flex: 1;
+}
+
+.codex-card h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.codex-card p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #ccc;
+}
+
+.arrow {
+  font-size: 22px;
+  opacity: 0.6;
+}
+/*///////////// Íconos del menú inferior /////////////////////////////////// */
+.bottom-nav {
+  position: fixed;
+  bottom: 8px; /* ⬇️ baja un poco más */
+  left: 8px;
+  right: 8px;
+
+  background: #181412;
+  border-radius: 18px;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  padding: 10px 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  z-index: 100;
+}
+
+/* Íconos del menú */
+.bottom-nav img {
+  width: 26px;
+  height: 26px;
+  opacity: 0.45;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.bottom-nav img:hover {
+  opacity: 0.8;
+}
+
+/* ACTIVO */
+.bottom-nav img.active {
+  opacity: 1;
+  transform: translateY(-4px) scale(1.1);
+  filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.8));
+}

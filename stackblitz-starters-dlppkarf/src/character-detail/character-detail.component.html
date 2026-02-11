@@ -1,0 +1,64 @@
+<header class="detail-header">
+  <img class="icon" [src]="iconBack" (click)="goBack()" />
+
+  <span class="header-title">|Códex – Personajes</span>
+
+  <img class="icon" [src]="iconLike" />
+</header>
+
+<!-- HERO -->
+<section
+  class="hero"
+  [style.backgroundImage]="'url(' + heroImage + ')'"
+>
+  <div class="hero-gradient">
+    <div class="hero-text">
+      <h1 class="name">{{ nombre }}</h1>
+      <span class="role">{{ titulo }}</span>
+
+      <div class="power">
+        <span class="power-label">PODER</span>
+        <div class="stars">
+          <img
+            *ngFor="let s of [].constructor(poder)"
+            [src]="iconPower"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INFO -->
+<section class="info">
+  <div class="info-card">
+    <h4>RAZA</h4>
+    <p>{{ raza }}</p>
+  </div>
+
+  <div class="info-card">
+    <h4>LUGAR DE ORIGEN</h4>
+    <p>{{ origen }}</p>
+  </div>
+
+  <div class="info-card video" (click)="goToVideo()">
+    <img [src]="iconVideo" />
+    <span>VIDEO<br />RECOMENDADO</span>
+  </div>
+</section>
+
+<!-- TABS -->
+<nav class="tabs">
+  <span class="active">RESUMEN</span>
+  <span>HISTORIA</span>
+  <span>HAZAÑAS</span>
+</nav>
+
+<!-- TEXTO -->
+<section class="description">
+  <p>
+    Gandalf es uno de los personajes
+    <strong>más importantes y poderosos</strong>
+    de El Señor de los Anillos y de toda la mitología creada por J.R.R. Tolkien.
+  </p>
+</section>

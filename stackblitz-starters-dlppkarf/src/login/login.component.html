@@ -1,0 +1,42 @@
+<div class="login">
+  <h1>The Fellowship<br />of Middle-earth</h1>
+
+  <div class="form">
+    <label>E-mail</label>
+    <div class="input-group">
+      <input
+        type="email"
+        placeholder="yourwebsitehere@email.com"
+        [(ngModel)]="email"
+      />
+
+      <span class="icon">✔</span>
+    </div>
+
+    <label>Contraseña</label>
+    <div class="input-group">
+      <input
+        type="password"
+        placeholder="••••••••••••"
+        [(ngModel)]="password"
+      />
+
+      <span class="icon">👁</span>
+    </div>
+
+    <a class="forgot" (click)="goToRecover()">
+      ¿Olvidaste tu contraseña?
+    </a>
+    
+
+
+    <p class="register">
+      ¿No tienes una cuenta?
+      <span (click)="goToRegister()">Regístrate</span>
+    </p>
+
+    <button class="btn-primary" (click)="login()">Entrar</button>
+
+    <p class="error" *ngIf="error">{{ error }}</p>
+  </div>
+</div>

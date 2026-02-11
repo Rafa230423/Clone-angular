@@ -1,0 +1,177 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  color: #fff;
+  font-family: 'Cinzel', serif;
+}
+
+.missions-container {
+  position: relative;
+  min-height: 100vh;
+}
+
+.missions-bg {
+  position: absolute;
+  inset: 0;
+  background: url('https://i.ibb.co/QF8BXTC1/bg.png') center/cover no-repeat;
+  filter: brightness(0.35);
+}
+
+.missions-content {
+  position: relative;
+  z-index: 2;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* Preguntas */
+
+.progress-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.question-icon {
+  width: 60px;
+  opacity: 0.4;
+  transition: 0.3s;
+}
+
+.question-icon.completed {
+  opacity: 1;
+  filter: drop-shadow(0 0 8px cyan);
+}
+
+/* Quiz */
+
+.quiz-box {
+  margin: 20px auto;
+  max-width: 300px;
+}
+
+.quiz-box button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  background: #a8743a;
+  color: white;
+  cursor: pointer;
+}
+
+.finished {
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+/* Botón principal */
+
+.start-btn {
+  background: #a8743a;
+  border: none;
+  border-radius: 24px;
+  padding: 10px 26px;
+  color: #fff;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+/* Logros */
+
+.section-title {
+  margin-top: 20px;
+  letter-spacing: 2px;
+}
+
+.achievements {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.achievement {
+  background: #2a2a2a;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 11px;
+}
+
+.achievement img {
+  width: 55px;
+  margin-bottom: 6px;
+}
+
+
+/*///////////// Íconos del menú inferior /////////////////////////////////// */
+.bottom-nav {
+  position: fixed;
+  bottom: 8px; /* ⬇️ baja un poco más */
+  left: 8px;
+  right: 8px;
+
+  background: #181412;
+  border-radius: 18px;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  padding: 10px 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  z-index: 100;
+}
+
+/* Íconos del menú */
+.bottom-nav img {
+  width: 26px;
+  height: 26px;
+  opacity: 0.45;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.bottom-nav img:hover {
+  opacity: 0.8;
+}
+
+/* ACTIVO */
+.bottom-nav img.active {
+  opacity: 1;
+  transform: translateY(-4px) scale(1.1);
+  filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.8));
+}
+
+/* === IMÁGENES Y AJUSTES VISUALES === */
+
+.hero-img {
+  width: 100%;
+  border-radius: 16px;
+  margin: 12px 0;
+}
+
+
+.quick img {
+  width: 64px;
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.bottom-nav img {
+  width: 28px;
+  cursor: pointer;
+}
+
+/* Progreso con fondo */
+.progress-bg {
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  padding: 12px;
+}
+

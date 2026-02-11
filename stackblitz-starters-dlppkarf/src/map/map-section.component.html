@@ -1,0 +1,58 @@
+<header class="map-header">
+  <span class="title">| Mapa</span>
+</header>
+
+<div class="map-overlay top">
+  📍 Ubicación actual: Ruinas de Moriah
+</div>
+<section class="map-container">
+  <img
+  class="map-image"
+  src="https://i.ibb.co/7xn9ZQTG/332-3325033-the-middle-earth-map-lord-of-the-rings.jpg"
+  alt="Mapa de la Tierra Media"
+/>
+  <div class="pin-wrapper">
+
+    <!-- Pin -->
+    <img
+      class="map-pin"
+      src="https://i.ibb.co/nqJxb94H/location.png"
+      alt="Ubicación"
+    />
+  
+    <!-- Card flotante -->
+    <div class="map-card">
+      <img src="https://i.ibb.co/k2CQZC1Z/Puerta.png" />
+      <h3>RUINAS DE MORIAH</h3>
+      <button (click)="openCodex()">ABRIR EN CÓDEX</button>
+    </div>
+  
+  </div>
+
+  <!-- Cómo llegar -->
+  <img
+    class="how-to"
+    src="https://i.ibb.co/Nn9QvSDN/llegar.png"
+    alt="Cómo llegar"
+  />
+</section>
+
+<div class="map-overlay bottom">
+  Explora antiguas rutas, secretos y territorios olvidados
+</div>
+
+
+
+<!-- MENÚ INFERIOR -->
+<nav class="bottom-nav">
+  <img src="https://i.ibb.co/d0jvxDWR/icono-castillo-menu.png"
+       (click)="goTo('home')" />
+  <img src="https://i.ibb.co/xS9FXsxQ/icono-de-libro-menu.png"
+       (click)="goTo('codex')" />
+  <img src="https://i.ibb.co/C5SwnrHX/icono-mapa-menu.png"
+       class="active" />
+       <img
+       src="https://i.ibb.co/GmQc1xF/iconoespadamenu.png"
+       (click)="goTo('/missions')"
+     />
+</nav>
